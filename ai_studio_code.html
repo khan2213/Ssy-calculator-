@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sukanya Samriddhi Yojana Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sukanya Samriddhi Yojana Calculator</h1>
+        <p>Calculate your potential savings with SSY based on the 2025 interest rate.</p>
+
+        <div class="input-group">
+            <label for="annualDeposit">Annual Deposit (Rs.):</label>
+            <input type="number" id="annualDeposit" min="250" max="150000" value="10000">
+        </div>
+
+        <div class="input-group">
+            <label for="girlAge">Girl's Current Age (Years):</label>
+            <input type="number" id="girlAge" min="0" max="9" value="5">
+        </div>
+
+        <button id="calculateBtn">Calculate SSY Maturity</button>
+
+        <div class="results">
+            <h2>Calculation Results</h2>
+            <p><strong>SSY Interest Rate:</strong> <span id="interestRate">8.2%</span></p>
+            <p><strong>Years of Deposit:</strong> <span id="depositYears"></span> years</p>
+            <p><strong>Maturity Age of Girl:</strong> <span id="maturityAge"></span> years</p>
+            <p><strong>Total Deposits Made:</strong> Rs. <span id="totalDeposits"></span></p>
+            <p><strong>Estimated Maturity Amount:</strong> Rs. <span id="maturityAmount"></span></p>
+            <p class="disclaimer">This is an estimation based on the current 8.2% interest rate and assumes consistent annual deposits. Actual returns may vary based on future government revisions to the interest rate.</p>
+        </div>
+
+        <div class="ssy-info">
+            <h2>About Sukanya Samriddhi Yojana</h2>
+            <p>The Sukanya Samriddhi Yojana (SSY) is a government-backed savings scheme in India aimed at encouraging parents to build a financial corpus for their girl child's education and marriage. Here are some key details:</p>
+            <ul>
+                <li><strong>Interest Rate:</strong> 8.2% p.a. (as per 2025 data provided)</li>
+                <li><strong>Minimum Investment:</strong> Rs. 250 in a financial year</li>
+                <li><strong>Maximum Investment:</strong> Rs. 1,50,000 in a financial year</li>
+                <li><strong>Eligibility:</strong> Can be opened by parents for a girl child before she turns 10 years old.</li>
+                <li><strong>Deposit Period:</strong> Deposits can be made for up to 15 years from the account opening date.</li>
+                <li><strong>Maturity:</strong> The account matures when the girl child attains 21 years of age, or upon her marriage after 18 years of age.</li>
+                <li><strong>Partial Withdrawal:</strong> Allowed up to 50% of the balance once the girl is 18 years of age.</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
